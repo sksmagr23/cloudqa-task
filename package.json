@@ -1,0 +1,17 @@
+{
+  "name": "cloudqa-task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "automation_tests.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node automation_tests.js"
+  },
+  "keywords": [],
+  "author": "sksmagr23",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "selenium-webdriver": "^4.38.0"
+  }
+}
